@@ -66,6 +66,7 @@ export const myStory = {
 export const socialLinks: Record<string, string> = {
   Instagram: 'https://www.instagram.com/lenainthewild/',
   TikTok: 'https://www.tiktok.com/@lenainthewild',
+  YouTube: 'https://www.youtube.com/@lenainthewild',
 };
 
 // Where each offer lives on The Leap. Used by the offer cards and the footer.
@@ -745,7 +746,7 @@ export const footer = {
     {
       label: 'Connect',
       // Socials show as icons, Contact as a link underneath
-      links: ['Instagram', 'TikTok', 'Substack', 'Contact'],
+      links: ['Instagram', 'TikTok', 'YouTube', 'Substack', 'Contact'],
     },
   ],
   currently: {
